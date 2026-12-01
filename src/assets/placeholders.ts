@@ -683,10 +683,10 @@ const dormTodo: Painter = (p, w, h) => {
     const label = 'TO DO';
     pixelText(p, label, Math.floor((w - pixelTextWidth(label)) / 2), 4, '#2a2130');
     p.p(7, 5, '#d33a3a'); p.p(w - 8, 5, '#d33a3a');
-    // six sticky notes, each with a ticked checkbox
-    const cols = ['#f7de6a', '#f2a6b8', '#a9d2f2', '#b5e3a6', '#f7de6a', '#f5b36a'];
+    // five sticky notes (three, then two centred), each with a ticked checkbox
+    const cols = ['#f7de6a', '#f2a6b8', '#a9d2f2', '#b5e3a6', '#f5b36a'];
     cols.forEach((c, i) => {
-        const x = 5 + (i % 3) * 15, y = 13 + Math.floor(i / 3) * 12;
+        const x = (i < 3 ? 5 : 12) + (i % 3) * 15, y = 13 + Math.floor(i / 3) * 12;
         p.r(x + 1, y + 1, 12, 10, 'rgba(60,30,10,0.3)');
         p.r(x, y, 12, 10, c);
         p.box(x + 1, y + 2, 4, 4, '#ffffff', '#2a2130');
@@ -797,16 +797,6 @@ const dormCloset: Painter = (p, w, h) => {
     const hy = 62;
     p.r(mid - 4, hy, 2, 8, '#e3b867'); p.r(mid - 4, hy, 1, 8, '#f3d48a');
     p.r(mid + 3, hy, 2, 8, '#e3b867'); p.r(mid + 3, hy, 1, 8, '#f3d48a');
-    // RA lanyard looped over the right handle: two blue strands down to a clip and an ID tag
-    const strap = '#2f74b5', strapL = '#5a9ad6';
-    p.r(mid + 2, hy + 1, 1, 9, strap); p.r(mid + 5, hy + 1, 1, 9, strap); p.r(mid + 3, hy - 1, 2, 1, strap);
-    p.p(mid + 2, hy + 3, strapL); p.p(mid + 5, hy + 6, strapL);
-    p.r(mid + 3, hy + 10, 2, 1, strap); p.r(mid + 3, hy + 11, 2, 2, '#b7bfcc'); // clip
-    const tx0 = mid - 2, ty0 = hy + 13;
-    p.box(tx0, ty0, 13, 15, '#f7f5ee');
-    p.r(tx0 + 1, ty0 + 1, 11, 3, UCLA_BLUE); p.r(tx0 + 5, ty0 + 2, 3, 1, '#1a1420'); // top band with the punch slot
-    pixelText(p, 'RA', tx0 + 3, ty0 + 6, UCLA_BLUE_D);
-    p.r(tx0 + 2, ty0 + 12, 9, 1, '#b7bfcc'); // name line
     p.r(1, h - 5, w - 2, 4, WOOD.deep);
 };
 

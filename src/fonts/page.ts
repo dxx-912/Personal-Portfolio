@@ -43,7 +43,7 @@ export function renderFontsGame(): string {
     return `
 <div class="fx-prompt prompt" style="position: static; transform: none; display: flex; margin: 0 0 16px;">
   <button type="button" class="chip chip-act"><kbd>E</kbd><span>Change outfit</span></button>
-  <button type="button" class="chip chip-info"><kbd>F</kbd><span>Resident Assistant</span></button>
+  <button type="button" class="chip chip-info"><kbd>F</kbd><span>Projects</span></button>
 </div>
 <section class="panel panel-tabs" aria-label="${esc(e.title)}">
   <header class="panel-head"><h2>${rich(e.title)}</h2><button class="panel-close" aria-label="Close">✕</button></header>

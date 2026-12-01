@@ -34,7 +34,7 @@ Links: Resume (PDF) as the primary button; LinkedIn, Email, GitHub, Instagram as
 
 How to play (keycaps): WASD = move, F = learn more, E = interact, mouse = click to walk.
 - UCLA dorm = work. Toronto bedroom = life.
-- Find all 18 stories (F) and 12 secrets (E). Try the basketball. (Both numbers come from the code, the same ones the HUD shows.)
+- Find all 17 stories (F) and 12 secrets (E). Try the basketball. (Both numbers come from the code, the same ones the HUD shows.)
 
 Footer buttons: "Start exploring" (closes the panel) and "No time? Quick view" (goes to /portfolio).
 
@@ -79,9 +79,8 @@ Photos: only `photos/Professional Headshot.png` (the HUD portrait source and the
 | International Business for Bruins | Consulting club providing members with professional development, real client work, and a network in international business. | Director of Marketing |
 | Business in Entertainment Association | Club connecting UCLA students to careers in the business of entertainment through panels, networking events, and premieres. | Director of Digital Media Committee |
 | UBS Technology Committee | Committee of UCLA's largest student organization that runs events and recruiting programs at the intersection of tech and business. | Committee Member |
-| UCLA Residential Life | Campus department that manages, programs, and supports the student living communities across "The Hill" and University Apartments. | Resident Assistant at Rieber Hall South, Floor 6 |
 
-Quick view leadership gallery order: Sharpe Fellows first, then DSP, IBB, BEA, UBS Technology Committee, ResLife, and Hope For Hearing last as the largest card.
+Quick view leadership gallery order: Sharpe Fellows first, then DSP, IBB, BEA, UBS Technology Committee, and Hope For Hearing last as the largest card.
 
 ### 2.3 Software projects (laptop, item 4)
 **Cold Outreach Automator** (use this name everywhere) · `photos/1 Dorm/04 Laptop, software projects/Cold email automator screenshots (2 to 4)/`
@@ -155,10 +154,7 @@ Quick view leadership gallery order: Sharpe Fellows first, then DSP, IBB, BEA, U
 - Use these exact club names everywhere (not "Business Club" or "Asian Heritage Club").
 - Photos: `photos/1 Dorm/07 Grad cap, Upper Canada College/` (hat toss folder is empty for now: keep its placeholder; the Asian Heritage & Culture Club has no photo, placeholder removed).
 
-### 2.7 Resident Assistant (closet, item 8)
-- Title: Resident Assistant, Rieber Hall South, Floor 6 (use "Resident Assistant", not "Residential Assistant")
-- Text: Supporting 98 residents: I handle conflicts, policy issues, and emergencies, organize programming, and help run move-in and orientation. I get a free single and free food in return, which is great cause UCLA has free food.
-- Photo: `photos/1 Dorm/08 Closet, Resident Assistant/You as an RA (1 photo)/`
+### 2.7 Closet (action only)
 - **Closet outfits (E action), replacing the earlier color list:** default white tee, black Stussy shirt, UCLA-branded shirt, white tank top, full suit. The tee recolors are cheap; the tank top and suit need their own sprite art (new shapes), which is approved. Persist the choice. Any logo on the Stussy shirt uses an image slot, never a drawn logo.
 
 ### 2.8 Hope For Hearing (shirt, item 9)

@@ -63,7 +63,6 @@ Daniel has finalized the professional content. `CONTENT_FINAL.md` (repo root) is
    - L.E.K. is "3rd place finalist out of 50+ teams", never a win. Update the item table in section 7 and PORTFOLIO_VIEW card [05] (label "3rd Place").
    - The cold email tool is named "Cold Outreach Automator".
    - Club names: "Business Competition Club" and "Asian Heritage & Culture Club" at UCC.
-   - "Resident Assistant", never "Residential Assistant".
    - Hope For Hearing scale is always past tense: "At its peak, ... 500+ members across 12 high school chapters in Canada."
    - Piano credential: "The Associate Diploma (ARCT) in Piano Performance and Harmony".
    - The major lives in one constant (`B.A. Economics, B.S. Cognitive Science` for now; Daniel may change it).
@@ -369,22 +368,24 @@ Open `reference/home-layout.png` (target) and `reference/current-home-iteration-
 
 ---
 
-## 7. Interactables (18 total)
+## 7. Interactables (17 total)
+
+The RA role is not on the site (removed at Daniel's request). The closet is action only, so the found counter totals 17; older "18" mentions in this file are history.
 
 Each content item has exactly one standing spot (yellow numbers in the layout images). Keys: **E = action**, **F = learn more (panel)**. Items marked "F only" have no action.
 
-### Dorm (professional), 9 items
+### Dorm (professional), 8 items
 | # | Object | E action | F panel content |
 |---|---|---|---|
 | 1 | HUD portrait (top left of screen, not in the room) | none | **About me.** Headshot, who Daniel is, what he is interested in (growth, tech, startups), short background, links (LinkedIn, email, resume download). Opens by clicking the portrait or pressing I. Counts as found when opened. |
 | 2 | Big UCLA pennant | none (F only) | **UCLA education.** Major (the `MAJOR` constant, currently B.A. Economics, B.S. Cognitive Science), GPA 3.72, expected graduation June 2029, coursework (microeconomic theory, macroeconomic theory, intro to C++, accounting principles), College Honours Student, photos with friends at UCLA. |
-| 3 | "TO DO" pin board | none (F only) | **Student orgs**, shown as a close up of the board where each sticky note is an org with a checked box: William F. Sharpe Fellows (Technology Track Vice President), Delta Sigma Pi, International Business for Bruins, Business in Entertainment Association, UBS Technology Committee, UCLA Residential Life (Resident Assistant). Selecting a note shows a one line description of the org and Daniel's role. |
+| 3 | "TO DO" pin board | none (F only) | **Student orgs**, shown as a close up of the board where each sticky note is an org with a checked box: William F. Sharpe Fellows (Technology Track Vice President), Delta Sigma Pi, International Business for Bruins, Business in Entertainment Association, UBS Technology Committee. Selecting a note shows a one line description of the org and Daniel's role. |
 | 4 | Laptop on the desk | none (F only) | **Software projects.** Tabs: Cold Outreach Automator (https://cold-email-automator-two.vercel.app/), Saved posts scroller (https://morning-scroller.vercel.app/), Ateball at Creative Labs (UI screenshots, no link). What, why, role, link. |
 | 5 | Binder labeled "Consulting stuff" | none (F only) | **Consulting.** Genesis Alternative Ventures (Project Manager) and the L.E.K. Case Competition (3rd place finalist out of 50+ teams), with slide screenshots. No trophy anywhere. |
 | 6 | Phone with an Instagram style screen | none (F only) | **Club marketing.** The panel is styled like a phone feed (original styling, see 5.4 for the screen image slot). Tabs DSP and IBB: what he did, measurable results, graphics grid (DSP Vogue campaign), the DSP rush video, and the DSP and IBB website rebuilds (screenshots plus a link out; not separate projects). |
 | 7 | Grad cap on the dresser | none (F only) | **High school only: Upper Canada College IB Diploma.** Hat toss photo, 40/45, 1560 SAT, HL Math A&I, English L&L, Economics; SL Mandarin B, Global Politics, ESS; extended essay on the geopolitical implications of Taiwan's semiconductor industry (link); Business Competition Club President (with photos) and Asian Heritage & Culture Club President (no photo). UCLA content moves to item 2. |
-| 8 | Closet | **Change outfit**: cycles white tee (default), black Stussy shirt, UCLA shirt, white tank top, full suit, with a small wardrobe puff effect. Shirt logos are image slots. Persist the choice in localStorage. | **Resident Assistant**, Rieber Hall South, Floor 6: what the job is, and photos. |
 | 9 | Folded white "Hope For Hearing" shirt on the dresser | none (F only) | **Hope For Hearing.** Mission, scale (past tense: "At its peak, ... 500+ members across 12 high school chapters in Canada"), stats, milestones, grants won, the founding story (short version plus "Read the whole story"), Instagram link, and a photo gallery. |
+| E only | Closet | **Change outfit**: cycles white tee (default), black Stussy shirt, UCLA shirt, white tank top, full suit, with a small wardrobe puff effect. Shirt logos are image slots. Persist the choice in localStorage. | none (the RA role was removed from the site) |
 | E only | Beanbag | Sit (character sinks in, small idle animation) | none |
 | E only | Dorm bed | Sit on the edge | none |
 | | Right door | Walk in to go home | |
@@ -407,7 +408,7 @@ Each content item has exactly one standing spot (yellow numbers in the layout im
 
 Removed for good: the North York window item (the window stays as decor), acting (item, laptop, YouTube embed, content, `/plain` section, TODO entries), the dorm mirror, the dorm floor lamp as an item (it is decor now), the multiple pennants, the L.E.K. trophy, the camera in the dorm, the headphones item (black headphones remain as dorm decor), Honour of Kings.
 
-The found counter reads "Found X of 18". Update `/plain` to match this item list and grouping.
+The found counter reads "Found X of 17". Update `/plain` to match this item list and grouping.
 
 ---
 
@@ -490,8 +491,8 @@ The found counter reads "Found X of 18". Update `/plain` to match this item list
 - Major: one constant, `MAJOR` in `src/content/profile.ts` (B.A. Economics, B.S. Cognitive Science for now; Daniel is double checking it against his resume).
 - Entertainment association: Business in Entertainment Association.
 - Piano credential: The Associate Diploma (ARCT) in Piano Performance and Harmony.
-- L.E.K.: 3rd place finalist out of 50+ teams, never a win. Club names at UCC: Business Competition Club, Asian Heritage & Culture Club. "Resident Assistant", never "Residential Assistant". The cold email tool is the Cold Outreach Automator.
-- Not on the site: NST, LionChase, Bruin Finance Society, Creative Labs project lead. The DSP and IBB website rebuilds live in the club marketing panel.
+- L.E.K.: 3rd place finalist out of 50+ teams, never a win. Club names at UCC: Business Competition Club, Asian Heritage & Culture Club. The cold email tool is the Cold Outreach Automator.
+- Not on the site: the RA role, NST, LionChase, Bruin Finance Society, Creative Labs project lead. The DSP and IBB website rebuilds live in the club marketing panel.
 
 ---
 
@@ -539,7 +540,7 @@ Keep this list current in `TODO_ASSETS.md`, grouped by item.
 - Confirmations from section 12.
 
 **Media**
-- Headshot; Royce Hall photo; UCC hat toss and club photos; Ateball screenshots; consulting slides; DSP and IBB graphics, rush videos, website screenshots; Hope For Hearing gallery; RA photo; family photo and gallery; cat photos; rowing, plaque, exercise, recital, food photos; longboard build photos; a gallery of his own photography.
+- Headshot; Royce Hall photo; UCC hat toss and club photos; Ateball screenshots; consulting slides; DSP and IBB graphics, rush videos, website screenshots; Hope For Hearing gallery; family photo and gallery; cat photos; rowing, plaque, exercise, recital, food photos; longboard build photos; a gallery of his own photography.
 - Links: resume PDF, LinkedIn, email, GitHub, extended essay, Spotify playlist.
 
 **Decisions**

@@ -16,10 +16,9 @@ interface Saved {
     secrets: string[];
 }
 
-/** The three bonus interactables. Not part of the 18. */
 /**
  * The Secrets counter: everything you can just press E for (sleeping aside). None of these count toward
- * the 18 found items. Ids match the room interactables (the basketball's is 'ball').
+ * the 17 found items. Ids match the room interactables (the basketball's is 'ball').
  */
 export const SECRETS = ['beanbag', 'closet', 'fridge', 'basketball', 'pullup', 'speaker', 'camera', 'piano', 'pie', 'cat', 'longboard', 'phone'] as const;
 export type SecretKey = typeof SECRETS[number];

@@ -118,16 +118,6 @@ export const dormContent: Record<string, Entry> = withMedia({
                 omit: ['timeline', 'whatIDid'],
                 hideGlance: true,
                 body: ["Committee of UCLA's largest student organization that runs events and recruiting programs at the intersection of tech and business."]
-            },
-            {
-                id: 'reslife',
-                short: 'ResLife RA',
-                title: 'UCLA Residential Life',
-                subtitle: 'Resident Assistant at Rieber Hall South, Floor 6',
-                role: 'Resident Assistant at Rieber Hall South, Floor 6',
-                omit: ['timeline', 'whatIDid'],
-                hideGlance: true,
-                body: ['Campus department that manages, programs, and supports the student living communities across "The Hill" and University Apartments.']
             }
         ]
     },
@@ -398,20 +388,6 @@ export const dormContent: Record<string, Entry> = withMedia({
                 body: ['Led 40+ members in running school wide cultural events for Lunar New Year and AAPI Month, plus potlucks, karaoke nights, trivia tournaments, and performances, with promo content reaching 12,000+ impressions.']
             }
         ]
-    },
-
-    // 8. Closet (E changes outfit)
-    closet: {
-        id: 'closet',
-        prompt: 'Resident Assistant',
-        plainGroup: 'experience',
-        title: 'Resident Assistant',
-        subtitle: 'Rieber Hall South, Floor 6',
-        body: [
-            'Supporting 98 residents: I handle conflicts, policy issues, and emergencies, organize programming, and help run move-in and orientation. I get a free single and free food in return, which is great cause UCLA has free food.'
-        ],
-        gallery: 'row',
-        images: [{ alt: 'Daniel as a Resident Assistant', slot: 'closet/ra' }]
     },
 
     // 9. Folded "Hope For Hearing" shirt on the dresser

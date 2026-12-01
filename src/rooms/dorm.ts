@@ -29,7 +29,7 @@ export const dorm: RoomDef = {
 
         // closet in the back right corner, poster P3 taped to its door
         { id: 'closet', texture: 'dorm_closet', x: 16.45, y: -4.0, layer: 'floor', solid: { x: 16.45, y: 0, w: 3.5, h: 2.5 } },
-        // the duck poster taped across the top of the wardrobe doors (the handles and the RA lanyard stay visible below)
+        // the duck poster taped across the top of the wardrobe doors (the handles stay visible below)
         { id: 'poster3', texture: 'slot_poster_duck', x: 17.075, y: -3.45, layer: 'floor', on: 'closet' },
 
         // top left: beanbag in the window light
@@ -70,7 +70,7 @@ export const dorm: RoomDef = {
         { id: 'laptop', target: 'laptop', spot: { x: 11.45, y: 3.55 }, facing: 'up', info: 'laptop' },
         { id: 'binder', target: 'binder', spot: { x: 13.25, y: 3.55 }, facing: 'up', info: 'binder' },
         { id: 'phone', target: 'phone', spot: { x: 14.7, y: 3.55 }, facing: 'up', info: 'phone' },
-        { id: 'closet', target: 'closet', spot: { x: 17.35, y: 3.15 }, facing: 'up', info: 'closet', action: 'outfit' },
+        { id: 'closet', target: 'closet', spot: { x: 17.35, y: 3.15 }, facing: 'up', action: 'outfit' },
         { id: 'gradcap', target: 'gradcap', spot: { x: 11.65, y: 5.5 }, facing: 'down', info: 'gradcap' },
         { id: 'shirt', target: 'shirt', spot: { x: 13.55, y: 5.5 }, facing: 'down', info: 'shirt' },
         { id: 'fridge', target: 'fridge', spot: { x: 4.65, y: 1.75 }, facing: 'up', action: 'drink' },

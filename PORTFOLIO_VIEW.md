@@ -55,7 +55,7 @@ Each card face must stand on its own: title, role, one line result, two or three
 
 ### Evening content
 - Hope For Hearing feature card: the scale line in the past tense ("At its peak, Hope For Hearing grew to 500+ members across 12 high school chapters in Canada."); counters 500+ members, 12 high school chapters, $25,000+ raised, 50+ events; click opens its detail panel (short story plus "Read the whole story").
-- Org tags: Sharpe Fellows (tech VP), Delta Sigma Pi, IBB, Business in Entertainment Association, UBS Tech Committee, ResLife RA. Each tag opens a small popover with a one line description and role.
+- Org tags: Sharpe Fellows (tech VP), Delta Sigma Pi, IBB, Business in Entertainment Association, UBS Tech Committee. Each tag opens a small popover with a one line description and role.
 - Education: UCLA (major `[TODO: confirm]`, honours student) and Upper Canada College (IB Diploma 40/45, SAT 1560). Each card opens a detail panel with the full education content.
 
 ### Night content (inventory)
@@ -166,7 +166,7 @@ These are approved and override anything above that conflicts.
 1. **Link label:** "No time to play? Quick view" with no sad face, in the game and anywhere else it appears.
 2. **Fonts:** subheadings, descriptions, card text, panel text, and the Morning, Work, Evening, Night, and Play nav all move to the pairing in CLAUDE.md section 0.1 G. They currently look like default browser text and do not match the brand. Labels and nav in Space Mono can be small caps style with letter spacing; paragraphs in Nunito at 17 to 18px.
 3. **Leadership (evening section) becomes a swipeable card gallery,** styled and behaving like "Selected work": a horizontal row of cards that scrolls or swipes, with arrow buttons on desktop, snap points, and a peek of the next card. Every card opens a detail panel exactly like the work panels (section 4), with a deep link.
-   - Order: William F. Sharpe Fellows, technology vice president, first; then the other orgs (Delta Sigma Pi, IBB, Business in Entertainment Association, UBS Technology Committee, UCLA ResLife RA); **Hope For Hearing last**, as the largest card in the gallery with its counters, so it reads as the closing highlight.
+   - Order: William F. Sharpe Fellows, technology vice president, first; then the other orgs (Delta Sigma Pi, IBB, Business in Entertainment Association, UBS Technology Committee); **Hope For Hearing last**, as the largest card in the gallery with its counters, so it reads as the closing highlight.
    - The separate org tag row goes away (the cards replace it). Education stays below the gallery.
 4. **Remove the footer line** "Same stories as the game, minus the walking."
 5. **More dynamic animation, tastefully:** gallery cards drift in with a slight stagger and settle; the active card in a gallery scales up a touch; section headings slide in with a short underline draw; inventory items wobble once on hover; panel images fade and scale in; the nav indicator slides between items instead of jumping. Keep every effect short (under 400ms), never block reading, and keep the reduced motion versions.

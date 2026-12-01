@@ -255,15 +255,6 @@
             }
         },
         {
-            "key": "closet/ra",
-            "folder": "1 Dorm/08 Closet, Resident Assistant/You as an RA (1 photo)",
-            "max": 0,
-            "alts": {
-                "IMG_5443.JPG": "Daniel cheering with a megaphone in front of a crowd",
-                "Yeawonderland (8) 2.jpg": "Daniel holding a giant Go Bruins foam finger on campus"
-            }
-        },
-        {
             "key": "shirt/gallery",
             "folder": "1 Dorm/09 Hope For Hearing shirt/Gallery (any number)",
             "max": 0,
