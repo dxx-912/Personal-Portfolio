@@ -38,7 +38,7 @@ export const profile: Profile = {
         { label: 'Email', href: 'mailto:dxing01@ucla.edu', icon: LOGOS.gmail },
         { label: 'GitHub', href: 'https://github.com/dxx-912', icon: LOGOS.github },
         { label: 'Instagram', href: instagram.url, icon: instagram.logo },
-        { label: 'Resume (PDF)', href: '/resume.pdf' }
+        { label: 'Resume (PDF)', href: '/Daniel_Xing_Resume.pdf' }
     ],
 
     // HUD portrait stats. They start here on every visit and change in play (src/game/session.ts):

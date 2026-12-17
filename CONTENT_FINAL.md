@@ -16,7 +16,7 @@ Rules: use this text as written (light grammar fixes only, never new facts). Any
 - LinkedIn: https://www.linkedin.com/in/dxing01/
 - GitHub: https://github.com/dxx-912
 - Instagram: @dxx_912 (https://www.instagram.com/dxx_912/)
-- Resume: `public/resume.pdf` (already in place). Every Resume button links to `/resume.pdf`.
+- Resume: `public/Daniel_Xing_Resume.pdf` (already in place). Every Resume button links to `/Daniel_Xing_Resume.pdf` (`/resume.pdf` redirects there).
 - Custom domain: decide later.
 
 ### 1.2 About me (HUD portrait panel, item 1)

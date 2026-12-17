@@ -4,6 +4,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "redirects": [
-    { "source": "/plain", "destination": "/portfolio", "permanent": true }
+    { "source": "/plain", "destination": "/portfolio", "permanent": true },
+    { "source": "/resume.pdf", "destination": "/Daniel_Xing_Resume.pdf", "permanent": false }
   ]
 }

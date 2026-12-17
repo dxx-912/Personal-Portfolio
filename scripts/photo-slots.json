@@ -14,36 +14,23 @@
             "folder": "1 Dorm/02 UCLA pennant/me and friends at UCLA",
             "max": 0,
             "alts": {
-                "IMG_4688.HEIC#1.png": "Daniel and friends posing in a dorm hallway at UCLA",
-                "IMG_4688.HEIC#2.png": "Daniel and friends under string lights at UCLA",
-                "IMG_4691.HEIC#1.png": "Daniel and friends out together at night",
-                "IMG_4691.HEIC#2.png": "Daniel and a bigger group of friends at night, thumbs up",
                 "IMG_6015.jpg": "Daniel and friends at a party with balloons",
-                "IMG_5682.jpg": "Daniel and a big group of friends on the beach at sunset",
-                "IMG_1620.JPG": "Daniel and a group of friends celebrating with a cake"
+                "IMG_1049.JPG": "Daniel and a big group of friends squeezed into a selfie next to a wall of plushies",
+                "IMG_5916.jpg": "Daniel and three friends posing in front of a wall of red envelopes",
+                "IMG_4691.HEIC#1.png": "Daniel and friends out together at night",
+                "IMG_4691.HEIC#2.png": "Daniel and a bigger group of friends at night, thumbs up"
             },
             "splitRows": [
-                "IMG_4688.HEIC",
                 "IMG_4691.HEIC"
             ],
             "first": [
                 "IMG_6015.jpg",
-                "IMG_5682.jpg",
-                "IMG_1620.JPG"
+                "IMG_1049.JPG",
+                "IMG_5916.jpg"
             ],
             "skip": [
-                "IMG_4691.HEIC#2.png",
-                "IMG_4688.HEIC#1.png",
-                "IMG_4688.HEIC#2.png"
-            ],
-            "crops": {
-                "IMG_5682.jpg": [
-                    0,
-                    0.3,
-                    1,
-                    1
-                ]
-            }
+                "IMG_4691.HEIC#2.png"
+            ]
         },
         {
             "key": "todo/sharpe",
@@ -63,18 +50,8 @@
             },
             "aspect": 1,
             "crops": {
-                "Fall 2026 Board Members.JPEG": [
-                    0,
-                    0.3125,
-                    1,
-                    0.9794
-                ],
-                "My DSP Twin and our Paddle For our Big.PNG": [
-                    0.0707,
-                    0.094,
-                    0.9293,
-                    0.7395
-                ]
+                "Fall 2026 Board Members.JPEG": [0, 0.3125, 1, 0.9794],
+                "My DSP Twin and our Paddle For our Big.PNG": [0.0707, 0.094, 0.9293, 0.7395]
             },
             "captions": {
                 "My DSP Twin and our Paddle For our Big.PNG": "My DSP twin and our paddle for our big, Andrew"
